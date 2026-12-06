@@ -1,0 +1,21 @@
+{
+  "name": "envguard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first .env drift and secret leak auditor",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --project tsconfig.build.json",
+    "test": "vitest run",
+    "envguard": "tsx src/cli/index.ts",
+    "envguard:self-check": "tsx src/cli/index.ts check .env.example .env.example"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
